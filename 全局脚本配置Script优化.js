@@ -3,4 +3,5 @@ function main(config) {
     config.rules = [];
   }
   config.rules.push("MATCH,DIRECT");
+  return config;
 }
