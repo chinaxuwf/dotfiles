@@ -1,5 +1,6 @@
 function main(config) {
+  if (!config.rules) {
+    config.rules = [];
+  }
   config.rules.push("MATCH,DIRECT");
-  // 返回最终配置
-  return config;
 }
